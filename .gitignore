@@ -1,0 +1,27 @@
+# Defines which files and directories Git ignores or does not ignore.
+
+# ----- Python bytecode -----
+__pycache__/
+*.py[cod]
+
+# ----- Virtual environment -----
+.venv/
+
+# ----- Test coverage -----
+htmlcov/
+.coverage
+
+# ----- Runtime data -----
+/data/board.json
+/data/board.json.tmp
+
+# ----- Editor settings -----
+.idea/
+.vscode/
+
+# ----- OS-generated files -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Note: data/board-sample.json is tracked intentionally as sample data.

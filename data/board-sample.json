@@ -1,0 +1,249 @@
+{
+    "next_task_id": 23,
+    "columns": [
+        {
+            "name": "To Do",
+            "tasks": [
+                {
+                    "id": 18,
+                    "title": "Submit the PHY109 Engineering Physics-I lab report",
+                    "description": "Pendulum experiment. Add the graphs.",
+                    "priority": "High",
+                    "due_on": "09-12-2021",
+                    "tags": [
+                        "phy109",
+                        "lab"
+                    ],
+                    "created_on": "01-12-2021",
+                    "completed_on": null,
+                    "archived_on": null
+                },
+                {
+                    "id": 20,
+                    "title": "Revise for the MAT101 Differential & Integral Calculus final",
+                    "description": "Limits, derivatives, and integrals.",
+                    "priority": "Medium",
+                    "due_on": "15-12-2021",
+                    "tags": [
+                        "mat101",
+                        "exam"
+                    ],
+                    "created_on": "06-12-2021",
+                    "completed_on": null,
+                    "archived_on": null
+                },
+                {
+                    "id": 17,
+                    "title": "Do the laundry",
+                    "description": "",
+                    "priority": "Low",
+                    "due_on": null,
+                    "tags": [
+                        "chores"
+                    ],
+                    "created_on": "30-11-2021",
+                    "completed_on": null,
+                    "archived_on": null
+                },
+                {
+                    "id": 22,
+                    "title": "Buy groceries",
+                    "description": "Rice, eggs, milk, and fruit.",
+                    "priority": "Medium",
+                    "due_on": "11-12-2021",
+                    "tags": [
+                        "home"
+                    ],
+                    "created_on": "09-12-2021",
+                    "completed_on": null,
+                    "archived_on": null
+                }
+            ]
+        },
+        {
+            "name": "In Progress",
+            "tasks": [
+                {
+                    "id": 14,
+                    "title": "Finish the CSE103 Structured Programming assignment",
+                    "description": "A grade calculator in C.\nSubmit online before midnight.",
+                    "priority": "High",
+                    "due_on": "10-12-2021",
+                    "tags": [
+                        "cse103"
+                    ],
+                    "created_on": "24-11-2021",
+                    "completed_on": null,
+                    "archived_on": null
+                },
+                {
+                    "id": 16,
+                    "title": "Write the ENG101 Basic English essay",
+                    "description": "500 words on technology in daily life.",
+                    "priority": "Medium",
+                    "due_on": "16-12-2021",
+                    "tags": [
+                        "eng101",
+                        "essay"
+                    ],
+                    "created_on": "29-11-2021",
+                    "completed_on": null,
+                    "archived_on": null
+                },
+                {
+                    "id": 12,
+                    "title": "Register for spring courses",
+                    "description": "Get seats in PHY209 Engineering Physics-II and CSE110 Object Oriented Programming.",
+                    "priority": "Low",
+                    "due_on": "18-12-2021",
+                    "tags": [
+                        "admin"
+                    ],
+                    "created_on": "18-11-2021",
+                    "completed_on": null,
+                    "archived_on": null
+                }
+            ]
+        },
+        {
+            "name": "Done",
+            "tasks": [
+                {
+                    "id": 15,
+                    "title": "Pay this month's rent",
+                    "description": "",
+                    "priority": "High",
+                    "due_on": "08-12-2021",
+                    "tags": [
+                        "home",
+                        "finance"
+                    ],
+                    "created_on": "26-11-2021",
+                    "completed_on": "06-12-2021",
+                    "archived_on": null
+                },
+                {
+                    "id": 13,
+                    "title": "Clean the room",
+                    "description": "",
+                    "priority": "Medium",
+                    "due_on": null,
+                    "tags": [
+                        "home",
+                        "chores"
+                    ],
+                    "created_on": "22-11-2021",
+                    "completed_on": "04-12-2021",
+                    "archived_on": null
+                },
+                {
+                    "id": 19,
+                    "title": "Hand in the CHE109 Engineering Chemistry-I worksheet",
+                    "description": "",
+                    "priority": "Low",
+                    "due_on": "08-12-2021",
+                    "tags": [
+                        "che109"
+                    ],
+                    "created_on": "02-12-2021",
+                    "completed_on": "08-12-2021",
+                    "archived_on": null
+                },
+                {
+                    "id": 21,
+                    "title": "Top up the phone balance",
+                    "description": "",
+                    "priority": "Low",
+                    "due_on": null,
+                    "tags": [
+                        "errands"
+                    ],
+                    "created_on": "07-12-2021",
+                    "completed_on": "09-12-2021",
+                    "archived_on": null
+                }
+            ]
+        }
+    ],
+    "archive": [
+        {
+            "id": 3,
+            "title": "Pay the tuition fee",
+            "description": "",
+            "priority": "High",
+            "due_on": "23-11-2021",
+            "tags": [
+                "finance"
+            ],
+            "created_on": "08-11-2021",
+            "completed_on": "19-11-2021",
+            "archived_on": "24-11-2021"
+        },
+        {
+            "id": 4,
+            "title": "Buy a scientific calculator",
+            "description": "",
+            "priority": "Low",
+            "due_on": null,
+            "tags": [
+                "errands"
+            ],
+            "created_on": "08-11-2021",
+            "completed_on": "12-11-2021",
+            "archived_on": "24-11-2021"
+        },
+        {
+            "id": 5,
+            "title": "Set up a monthly budget",
+            "description": "Rent, food, transport, and phone.",
+            "priority": "Medium",
+            "due_on": null,
+            "tags": [
+                "finance"
+            ],
+            "created_on": "09-11-2021",
+            "completed_on": "21-11-2021",
+            "archived_on": "24-11-2021"
+        },
+        {
+            "id": 7,
+            "title": "Take the PHY109 Engineering Physics-I midterm",
+            "description": "",
+            "priority": "High",
+            "due_on": "18-11-2021",
+            "tags": [
+                "phy109",
+                "exam"
+            ],
+            "created_on": "10-11-2021",
+            "completed_on": "18-11-2021",
+            "archived_on": "24-11-2021"
+        },
+        {
+            "id": 8,
+            "title": "Give the ENG101 Basic English presentation",
+            "description": "",
+            "priority": "Medium",
+            "due_on": "01-12-2021",
+            "tags": [
+                "eng101"
+            ],
+            "created_on": "15-11-2021",
+            "completed_on": "01-12-2021",
+            "archived_on": "03-12-2021"
+        },
+        {
+            "id": 10,
+            "title": "Return library books",
+            "description": "",
+            "priority": "Low",
+            "due_on": null,
+            "tags": [
+                "errands"
+            ],
+            "created_on": "17-11-2021",
+            "completed_on": "30-11-2021",
+            "archived_on": "03-12-2021"
+        }
+    ]
+}
